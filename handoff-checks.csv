@@ -1,0 +1,8 @@
+Check,Expected outcome,Actual outcome,Evidence reference,Reviewer,Status
+Form and contact,Expected contact and source appear once,,,,Pending
+Lead assignment,Intended person or queue receives the lead,,,,Pending
+Appointment,One booking matches the selected calendar and local time,,,,Pending
+Booked lead,Prospect follow-up stops and intended appointment confirmations remain,,,,Pending
+Unbooked control,Eligible lead continues on the prospect path,,,,Pending
+Reschedule or cancellation,Logs match agreed behavior with no duplicate communication,,,,Pending
+Agency handoff,Reviewer can repeat the checks and find open exceptions,,,,Pending
