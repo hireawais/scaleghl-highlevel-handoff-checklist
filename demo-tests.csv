@@ -1,0 +1,8 @@
+Demo,Test input,Expected result,Observed result in your account,Evidence,Owner
+Roofing intake,Submit a fictional estimate request during business hours,One inquiry attributed to the agreed source and assigned to the estimator,,,
+Roofing intake,Reply before the next prospecting message,Reply is visible to the owner and remaining prospecting outreach stops,,,
+Roofing intake,Reschedule the test appointment,Old reminder is suppressed and a reminder uses the new appointment time,,,
+Roofing intake,Send an after-hours inquiry,The agency-approved fallback receives it or the exception is documented,,,
+Booking repair,Enroll a controlled contact and book before the next scheduled prospecting step,No later prospecting send and the booking confirmation remains eligible,,,
+Booking repair,Repeat with an unbooked control contact,The intended unbooked follow-up still runs,,,
+Booking repair,Cancel then reschedule using the client's actual booking source,The outcome follows the documented cancellation and reschedule rules,,,

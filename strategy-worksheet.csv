@@ -1,0 +1,11 @@
+Decision,Worked example (illustrative USD),Your agency
+Buyer and job,US roofing agency with one signed client,
+Acceptance condition,A new estimate request reaches the assigned estimator and obsolete follow-up stops,
+Pilot scope,One location + one form + one pipeline + one calendar + one follow-up sequence,
+Agency sale,1000,
+Quoted implementation cost,500,
+Internal review hours,3,
+Loaded hourly cost,40,
+Other direct costs,30,
+Contribution before shared overhead,350 = 1000 minus 500 minus 120 minus 30,
+Decision after test,Repeat only when acceptance checks pass and actual contribution meets your target,

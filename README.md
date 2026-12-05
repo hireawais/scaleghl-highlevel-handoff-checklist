@@ -15,3 +15,9 @@ ScaleGHL publishes this blank template for agencies reviewing a client build. Us
 - [ScaleGHL's fulfillment acceptance guide](https://www.scaleghl.com/gohighlevel-agency-fulfillment-acceptance-checklist/) describes the pilot, reviewer roles and each pass condition.
 - [ScaleGHL's post-booking workflow troubleshooting guide](https://www.scaleghl.com/why-gohighlevel-keeps-sending-follow-ups-after-booking/) covers the source event and the repeat test.
 - [HighLevel execution logs and enrollment history](https://help.gohighlevel.com/support/solutions/articles/155000003992-workflows-improved-execution-logs-enrollment-history) shows where to verify the workflow run.
+
+## Worked agency pilot
+
+Use the [agency strategy worksheet](strategy-worksheet.csv) to scope one client and work through an illustrative contribution calculation. The [demo test sheet](demo-tests.csv) covers roofing intake and post-booking workflow repair. Fill in observed results only after running the checks in your approved test account.
+
+ScaleGHL's [agency strategy service](https://www.scaleghl.com/services/strategy/) explains how to choose the first account. The [roofing example](https://www.scaleghl.com/case-studies/roofing-estimates/) shows the handoff the agency can give its client.
