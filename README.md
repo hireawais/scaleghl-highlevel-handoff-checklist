@@ -21,3 +21,5 @@ ScaleGHL publishes this blank template for agencies reviewing a client build. Us
 Use the [agency strategy worksheet](strategy-worksheet.csv) to scope one client and work through an illustrative contribution calculation. The [demo test sheet](demo-tests.csv) covers roofing intake and post-booking workflow repair. Fill in observed results only after running the checks in your approved test account.
 
 ScaleGHL's [agency strategy service](https://www.scaleghl.com/services/strategy/) explains how to choose the first account. The [roofing example](https://www.scaleghl.com/case-studies/roofing-estimates/) shows the handoff the agency can give its client.
+
+The [written walkthroughs](walkthroughs.md) specify the test setup, steps, expected outcomes, and evidence to hand back.
