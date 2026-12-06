@@ -53,13 +53,13 @@ Use this index to select the result your account manager should verify. Scenario
 
 - Start at the campaign URL and verify the resulting test record and thank-you path. [GoHighLevel Sales Funnel Build](https://www.scaleghl.com/services/specialties/sales-funnel-build/)
 - Check the CTA, disclosure and success message on a small viewport. [GoHighLevel Landing Page Build](https://www.scaleghl.com/services/specialties/landing-page-build/)
-- Visit the main pages and submit one test inquiry from a service page. [GoHighLevel HighLevel Website Build](https://www.scaleghl.com/services/specialties/website-build/)
+- Visit the main pages and submit one test inquiry from a service page. [GoHighLevel Website Build](https://www.scaleghl.com/services/specialties/website-build/)
 - Load the original entry URL, then complete the revised path with a test lead. [GoHighLevel Funnel Redesign](https://www.scaleghl.com/services/specialties/funnel-redesign/)
 - Submit one test from each variant and validate the measurement labels. [GoHighLevel Funnel A/B Test Setup](https://www.scaleghl.com/services/specialties/funnel-ab-testing/)
 - Verify the preferred hostname and fallback host over HTTPS after propagation. [GoHighLevel Domain Connection and SSL Setup](https://www.scaleghl.com/services/specialties/domain-and-ssl-setup/)
 - Fetch selected legacy URLs and verify a single hop to the intended canonical destination. [GoHighLevel URL Redirect Mapping](https://www.scaleghl.com/services/specialties/redirect-mapping/)
-- Publish the approved sample and verify its public URL and discoverability. [GoHighLevel HighLevel Blog Setup](https://www.scaleghl.com/services/specialties/highlevel-blog-setup/)
-- Submit a test on WordPress and verify the HighLevel contact and owner once. [GoHighLevel WordPress and HighLevel Integration](https://www.scaleghl.com/services/specialties/wordpress-highlevel-integration/)
+- Publish the approved sample and verify its public URL and discoverability. [GoHighLevel Blog Setup](https://www.scaleghl.com/services/specialties/highlevel-blog-setup/)
+- Submit a test on WordPress and verify the HighLevel contact and owner once. [WordPress and GoHighLevel Integration](https://www.scaleghl.com/services/specialties/wordpress-highlevel-integration/)
 
 <a id="messaging"></a>
 ## Phone, email and conversations
@@ -96,15 +96,15 @@ Use this index to select the result your account manager should verify. Scenario
 
 [How to rehearse a CRM migration into GoHighLevel](https://www.scaleghl.com/services/implementation-library/migration/)
 
-- Compare deal counts and owners by stage for a controlled batch. [GoHighLevel HubSpot to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/hubspot-to-highlevel/)
-- Compare a synthetic account with several related records after the rehearsal. [GoHighLevel Salesforce to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/salesforce-to-highlevel/)
-- Reconcile open value and stage counts before turning on new automation. [GoHighLevel Pipedrive to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/pipedrive-to-highlevel/)
-- Import a suppressed sample and verify it stays ineligible for follow-up. [GoHighLevel Keap to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/keap-to-highlevel/)
-- Reconcile subscribed and suppressed samples before any production send. [GoHighLevel ActiveCampaign to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/activecampaign-to-highlevel/)
-- Submit a synthetic form via the new funnel and verify the old entry follows the planned redirect. [GoHighLevel ClickFunnels to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/clickfunnels-to-highlevel/)
+- Compare deal counts and owners by stage for a controlled batch. [HubSpot to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/hubspot-to-highlevel/)
+- Compare a synthetic account with several related records after the rehearsal. [Salesforce to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/salesforce-to-highlevel/)
+- Reconcile open value and stage counts before turning on new automation. [Pipedrive to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/pipedrive-to-highlevel/)
+- Import a suppressed sample and verify it stays ineligible for follow-up. [Keap to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/keap-to-highlevel/)
+- Reconcile subscribed and suppressed samples before any production send. [ActiveCampaign to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/activecampaign-to-highlevel/)
+- Submit a synthetic form via the new funnel and verify the old entry follows the planned redirect. [ClickFunnels to GoHighLevel Migration](https://www.scaleghl.com/services/specialties/clickfunnels-to-highlevel/)
 - Compare expected imports, skipped rows and conflicts with the rehearsal report. [GoHighLevel CSV Contact Import](https://www.scaleghl.com/services/specialties/csv-contact-import/)
 - Replay a sample and confirm the planned duplicate outcome on both sides. [GoHighLevel Zapier or Make Integration](https://www.scaleghl.com/services/specialties/zapier-make-integration/)
-- Force a safe validation error and confirm it surfaces without silently losing the event. [GoHighLevel HighLevel API Integration](https://www.scaleghl.com/services/specialties/highlevel-api-integration/)
+- Force a safe validation error and confirm it surfaces without silently losing the event. [GoHighLevel API Integration](https://www.scaleghl.com/services/specialties/highlevel-api-integration/)
 
 <a id="saas"></a>
 ## SaaS Mode, agency operations and access
@@ -132,7 +132,7 @@ Use this index to select the result your account manager should verify. Scenario
 - Simulate a supported failed renewal or cancellation event and verify the agreed access state. [GoHighLevel Subscription Lifecycle Automation](https://www.scaleghl.com/services/specialties/subscription-automation/)
 - Send a controlled estimate and confirm acceptance updates the correct record. [GoHighLevel Estimate and Proposal Setup](https://www.scaleghl.com/services/specialties/estimates-and-proposals/)
 - Complete a controlled signature and verify its approval or fulfillment event. [GoHighLevel Documents and E-Signature Workflow](https://www.scaleghl.com/services/specialties/documents-and-signatures/)
-- Buy one controlled SKU in supported test mode and verify the correct amount and order record. [GoHighLevel HighLevel Online Store Setup](https://www.scaleghl.com/services/specialties/store-setup/)
+- Buy one controlled SKU in supported test mode and verify the correct amount and order record. [GoHighLevel Online Store Setup](https://www.scaleghl.com/services/specialties/store-setup/)
 - Replay the same controlled paid event and verify fulfillment runs only as agreed. [GoHighLevel Order Fulfillment Automation](https://www.scaleghl.com/services/specialties/order-fulfillment-automation/)
 - Start two controlled checkouts and complete one before the reminder window. [GoHighLevel Abandoned Checkout Automation](https://www.scaleghl.com/services/specialties/abandoned-checkout/)
 
@@ -146,7 +146,7 @@ Use this index to select the result your account manager should verify. Scenario
 - Complete one controlled job per location and verify each request points to its own approved profile. [GoHighLevel Multi-Location Reputation Setup](https://www.scaleghl.com/services/specialties/multi-location-reputation/)
 - Route a synthetic difficult review to the required staff owner. [GoHighLevel Review Response Workflow Setup](https://www.scaleghl.com/services/specialties/review-response-operations/)
 - Schedule a controlled draft or test on an approved channel and confirm intended timing. [GoHighLevel Social Planner Setup](https://www.scaleghl.com/services/specialties/social-planner-setup/)
-- Send a platform test lead and trace source, owner and workflow enrollment. [GoHighLevel Meta Lead Ads to HighLevel Setup](https://www.scaleghl.com/services/specialties/meta-lead-ads/)
+- Send a platform test lead and trace source, owner and workflow enrollment. [Meta Lead Ads to GoHighLevel Setup](https://www.scaleghl.com/services/specialties/meta-lead-ads/)
 - Trace a controlled event and verify duplicate handling at the reporting destination. [GoHighLevel Google Ads Conversion Tracking Setup](https://www.scaleghl.com/services/specialties/google-ads-conversion-tracking/)
 - Land from a tagged URL and verify the expected fields on the final test record. [GoHighLevel Lead Source and UTM Attribution Setup](https://www.scaleghl.com/services/specialties/lead-attribution-setup/)
 - Scan the proof artwork on two device types and verify destination and campaign parameters. [GoHighLevel QR Campaign Tracking Setup](https://www.scaleghl.com/services/specialties/qr-campaign-tracking/)
@@ -160,7 +160,7 @@ Use this index to select the result your account manager should verify. Scenario
 - Cancel a controlled membership and verify the agreed retained or removed access. [GoHighLevel Membership Access Automation](https://www.scaleghl.com/services/specialties/membership-access-setup/)
 - Check a new learner sees the intended first module and locked lessons behave as agreed. [GoHighLevel Course Structure Build](https://www.scaleghl.com/services/specialties/course-structure-build/)
 - Compare key lessons and one sample learner experience before opening access. [GoHighLevel Course Migration](https://www.scaleghl.com/services/specialties/course-migration/)
-- Enter as non-admin and confirm gated discussions are only available to the intended group. [GoHighLevel HighLevel Community Setup](https://www.scaleghl.com/services/specialties/community-setup/)
+- Enter as non-admin and confirm gated discussions are only available to the intended group. [GoHighLevel Community Setup](https://www.scaleghl.com/services/specialties/community-setup/)
 - Complete a controlled learner run and check the certificate fields and trigger. [GoHighLevel Course Certificate Setup](https://www.scaleghl.com/services/specialties/certificate-setup/)
 - Apply one controlled affiliate link and verify the conversion record and review status. [GoHighLevel Affiliate Manager Setup](https://www.scaleghl.com/services/specialties/affiliate-manager-setup/)
 - Register a sample attendee and confirm the reminder time and handoff logic. [GoHighLevel Webinar Registration and Follow-Up](https://www.scaleghl.com/services/specialties/webinar-registration-setup/)
@@ -177,7 +177,6 @@ Use this index to select the result your account manager should verify. Scenario
 - Create one invalid controlled record and verify the exception gets surfaced. [GoHighLevel CRM Data Quality Checks](https://www.scaleghl.com/services/specialties/data-quality-monitoring/)
 - Reproduce a controlled validation failure and verify it is found through the procedure. [GoHighLevel Workflow Monitoring Setup](https://www.scaleghl.com/services/specialties/workflow-monitoring/)
 - Run one end-to-end case, one negative case and one replay with evidence for each. [GoHighLevel Implementation QA and Acceptance Testing](https://www.scaleghl.com/services/specialties/implementation-qa/)
-- Have a learner complete one controlled task and explain what to do on failure. [GoHighLevel HighLevel Team Training](https://www.scaleghl.com/services/specialties/highlevel-training/)
-- Have the recipient find a workflow and repeat one acceptance check independently. [GoHighLevel HighLevel Admin Handoff](https://www.scaleghl.com/services/specialties/admin-handoff/)
-- Run one sample ticket from intake through acceptance and record the handoff. [GoHighLevel Ongoing GoHighLevel Technical Support](https://www.scaleghl.com/services/specialties/ongoing-technical-support/)
-
+- Have a learner complete one controlled task and explain what to do on failure. [GoHighLevel Team Training](https://www.scaleghl.com/services/specialties/highlevel-training/)
+- Have the recipient find a workflow and repeat one acceptance check independently. [GoHighLevel Admin Handoff](https://www.scaleghl.com/services/specialties/admin-handoff/)
+- Run one sample ticket from intake through acceptance and record the handoff. [Ongoing GoHighLevel Technical Support](https://www.scaleghl.com/services/specialties/ongoing-technical-support/)
