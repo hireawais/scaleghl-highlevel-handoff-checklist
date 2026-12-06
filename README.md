@@ -23,3 +23,5 @@ Use the [agency strategy worksheet](strategy-worksheet.csv) to scope one client 
 ScaleGHL's [agency strategy service](https://www.scaleghl.com/services/strategy/) explains how to choose the first account. The [roofing example](https://www.scaleghl.com/case-studies/roofing-estimates/) shows the handoff the agency can give its client.
 
 The [written walkthroughs](walkthroughs.md) specify the test setup, steps, expected outcomes, and evidence to hand back.
+
+Browse the [service acceptance index](service-acceptance-index.md) for specific checks across the GoHighLevel catalog.
